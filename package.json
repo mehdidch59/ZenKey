@@ -42,5 +42,8 @@
     "vite": "^7.3.0",
     "vite-tsconfig-paths": "^5.1.4"
   },
-  "overrides": {}
+  "overrides": {
+    "ws": ">=8.23.0",
+    "glob": ">=14.0.6"
+  }
 }
